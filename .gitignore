@@ -1,0 +1,7 @@
+.venv/
+wmpfdebugger/
+wmpfhome/
+__pycache__/
+*.pyc
+*.log
+config.local.json

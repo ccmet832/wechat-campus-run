@@ -1,0 +1,10 @@
+{
+  "appid": "",
+  "base_url": "",
+  "weixin_exe": "",
+  "miniapp_name": "目标小程序",
+  "miniapp_window_title": "",
+  "route_file": "examples/route.example.json",
+  "debugger_dir": "wmpfdebugger",
+  "cdp_port": 62000
+}
